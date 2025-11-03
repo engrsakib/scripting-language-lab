@@ -236,11 +236,11 @@ export default function Home() {
                 </a>
               ) : (
                 <>
-                  <a href="/auth/signup" className="px-8 py-3 bg-indigo-600 text-white rounded-full font-semibold text-base hover:bg-indigo-700 transition shadow-lg hover:shadow-indigo-300">
+                  <a href="/dashboard" className="px-8 py-3 bg-indigo-600 text-white rounded-full font-semibold text-base hover:bg-indigo-700 transition shadow-lg hover:shadow-indigo-300">
                     Get Started Free
                   </a>
-                  <a href="/features" className="px-8 py-3 rounded-full font-semibold text-base text-gray-700 hover:bg-gray-50 transition">
-                    Learn More
+                  <a href="/matches" className="px-8 py-3 rounded-full font-semibold text-base text-gray-700 hover:bg-gray-50 transition">
+                    Matches
                   </a>
                 </>
               )}
